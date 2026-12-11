@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Documentation
+    url: https://github.com/omarbakkali/OPTICLOUD/blob/main/docs/INSTALLATION.md
+    about: Guide d'installation, de déploiement et FAQ
+  - name: Signaler une vulnérabilité
+    url: https://github.com/omarbakkali/OPTICLOUD/security/policy
+    about: Merci de ne pas ouvrir d'issue publique pour un problème de sécurité

@@ -1,0 +1,30 @@
+# ============================================================
+# OPTI CLOUD PRO — protection Apache
+# ============================================================
+DirectoryIndex index.php
+
+<IfModule mod_autoindex.c>
+    Options -Indexes
+</IfModule>
+
+ServerSignature Off
+
+# Fichiers sensibles (scripts SQL, journaux, documentation, sauvegardes)
+<FilesMatch "\.(sql|log|md|ini|bak|sh|env)$">
+    <IfModule mod_authz_core.c>
+        Require all denied
+    </IfModule>
+    <IfModule !mod_authz_core.c>
+        Order allow,deny
+        Deny from all
+    </IfModule>
+</FilesMatch>
+
+# Dossier .git et fichiers cachés
+RedirectMatch 404 /\.git
+
+<IfModule mod_headers.c>
+    Header always set X-Content-Type-Options "nosniff"
+    Header always set X-Frame-Options "SAMEORIGIN"
+    Header always set Referrer-Policy "strict-origin-when-cross-origin"
+</IfModule>
