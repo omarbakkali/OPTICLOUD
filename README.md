@@ -14,8 +14,9 @@ Ventes, stock, clients, ordonnances, rendez-vous et rapports — dans une seule 
 [![Bootstrap](https://img.shields.io/badge/Bootstrap-5.3-7952B3?logo=bootstrap&logoColor=white)](https://getbootstrap.com/)
 [![Version](https://img.shields.io/badge/version-4.2-0e7490)](CHANGELOG.md)
 [![Licence](https://img.shields.io/badge/licence-MIT-15803d)](LICENSE)
+[![Démo](https://img.shields.io/badge/d%C3%A9mo-en%20ligne-0e7490?logo=googlechrome&logoColor=white)](https://omar.gt.tc/OPTICLOUD/)
 
-[Fonctionnalités](#fonctionnalités) · [Aperçu](#aperçu-de-linterface) · [Installation](#démarrage-rapide) · [Documentation](#documentation) · [Sécurité](#sécurité)
+[Fonctionnalités](#fonctionnalités) · [Démo en ligne](#démo-en-ligne) · [Aperçu](#aperçu-de-linterface) · [Installation](#démarrage-rapide) · [Documentation](#documentation) · [Sécurité](#sécurité)
 
 </div>
 
@@ -30,6 +31,16 @@ Ventes, stock, clients, ordonnances, rendez-vous et rapports — dans une seule 
 - **Pourquoi ?** Gagner du temps au comptoir, sécuriser les encaissements et ne plus perdre le fil du stock.
 
 > **Aucune dépendance externe** : Bootstrap, Bootstrap Icons et Chart.js sont servis depuis le dépôt. L'application fonctionne sans accès Internet.
+
+## Démo en ligne
+
+Une instance de démonstration est disponible ici :
+
+### **[omar.gt.tc/OPTICLOUD](https://omar.gt.tc/OPTICLOUD/)**
+
+Connectez-vous avec le compte **admin / Admin@2026** (ou consultez les [comptes de démonstration](#comptes-de-démonstration)).
+
+> Instance publique de démonstration : les données peuvent être modifiées ou réinitialisées à tout moment. N'y saisissez **aucune donnée personnelle ou réelle** (clients, ordonnances, coordonnées).
 
 ## Aperçu de l'interface
 
@@ -128,6 +139,7 @@ git clone https://github.com/omarbakkali/OPTICLOUD.git
 | Employé | `employe` | `Employe@2026` |
 
 > ⚠️ **Changez ces mots de passe dès la première connexion** : *menu du profil → Mon profil*. L'application affiche un bandeau d'alerte tant qu'ils sont actifs.
+> Ces identifiants fonctionnent également sur la [démo en ligne](https://omar.gt.tc/OPTICLOUD/).
 
 ### Mise en production
 

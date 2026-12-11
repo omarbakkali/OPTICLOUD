@@ -8,6 +8,7 @@ Le format s'appuie sur [Keep a Changelog](https://keepachangelog.com/fr/1.1.0/) 
 
 ### Ajouté
 
+- Lien vers l'instance de démonstration en ligne dans le README.
 - Identité visuelle du projet : logo vectoriel, bannière et captures d'interface dans `assets/branding/` et `docs/screenshots/`.
 - Documentation structurée : guide d'installation, guide de déploiement, architecture, FAQ, politique de sécurité et guide de contribution.
 - Fichiers `.htaccess` : blocage des dossiers sensibles, des scripts SQL, des journaux et du dossier `.git`.
