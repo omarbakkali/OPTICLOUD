@@ -1,0 +1,8 @@
+# Accès direct interdit (les fichiers sont inclus par PHP, jamais servis par le navigateur)
+<IfModule mod_authz_core.c>
+    Require all denied
+</IfModule>
+<IfModule !mod_authz_core.c>
+    Order allow,deny
+    Deny from all
+</IfModule>

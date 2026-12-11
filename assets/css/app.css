@@ -176,7 +176,7 @@ a.pill:hover{filter:brightness(.95)}
 .kpi:before{content:"";position:absolute;left:0;top:0;bottom:0;width:3px;background:var(--kc,var(--brand))}
 a.kpi:hover{transform:translateY(-2px);border-color:var(--brand-line);box-shadow:0 12px 28px rgba(14,116,144,.13);color:var(--ink)}
 .kpi-icon{height:46px;width:46px;border-radius:12px;display:grid;place-items:center;font-size:21px;flex:0 0 auto}
-.kpi-val{display:block;font-size:24px;font-weight:800;line-height:1.1;letter-spacing:-.02em}
+.kpi-val{display:block;font-size:clamp(17px,1.45vw,24px);font-weight:800;line-height:1.1;letter-spacing:-.02em;white-space:nowrap}
 .kpi-label{display:block;font-size:12.5px;color:var(--muted);font-weight:600;margin-top:2px}
 .kpi-blue{--kc:var(--brand)} .kpi-sky{--kc:#0b6e96} .kpi-green{--kc:var(--green)} .kpi-rose{--kc:var(--rose)} .kpi-amber{--kc:#d97706}
 .kpi-blue .kpi-icon{background:var(--brand-soft);color:var(--brand)} .kpi-sky .kpi-icon{background:#e0f2fb;color:#0b6e96}

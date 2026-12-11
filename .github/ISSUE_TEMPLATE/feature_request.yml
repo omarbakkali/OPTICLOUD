@@ -1,0 +1,51 @@
+name: Proposer une fonctionnalité
+description: Suggérer une amélioration ou un nouveau module
+title: "[Idée] "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Décrivez le besoin réel avant la solution technique : cela aide à choisir la meilleure approche.
+
+  - type: textarea
+    id: need
+    attributes:
+      label: Besoin
+      description: Quel problème cette fonctionnalité résout-elle, pour quel utilisateur ?
+      placeholder: "Au comptoir, nous devons pouvoir ..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Solution proposée
+      description: Décrivez le comportement attendu dans l'interface.
+    validations:
+      required: true
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives envisagées
+      description: Solutions de contournement actuelles ou autres approches possibles.
+    validations:
+      required: false
+
+  - type: dropdown
+    id: scope
+    attributes:
+      label: Module concerné
+      options:
+        - Tableau de bord
+        - Ventes et factures
+        - Clients et ordonnances
+        - Rendez-vous
+        - Produits et stock
+        - Commandes fournisseurs
+        - Rapports et administration
+        - Installation et déploiement
+        - Autre
+    validations:
+      required: true

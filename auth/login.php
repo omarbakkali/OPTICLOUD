@@ -28,11 +28,12 @@ $issues = db_check();
 <div class="login-wrap">
     <section class="login-brand">
         <div class="brand"><span class="brand-mark"><i class="bi bi-eyeglasses"></i></span><span class="brand-text"><?php echo e(APP_NAME) ?><small>PRO</small></span></div>
-        <h1>Gérez votre cabinet d’optique en toute simplicité.</h1>
-        <p>Produits, stocks, fournisseurs et mouvements : tout est centralisé, sécurisé et à jour en temps réel.</p>
+        <h1>Pilotez votre cabinet d’optique, du rendez-vous à la facture.</h1>
+        <p>Ventes, clients, ordonnances, stock et rapports : tout votre cabinet réuni dans une interface unique, sécurisée et à jour en temps réel.</p>
         <ul>
-            <li><i class="bi bi-check2-circle"></i> Suivi du stock avec historique complet</li>
-            <li><i class="bi bi-check2-circle"></i> Alertes de rupture et de stock faible</li>
+            <li><i class="bi bi-check2-circle"></i> Ventes, factures et encaissements</li>
+            <li><i class="bi bi-check2-circle"></i> Clients, ordonnances et rendez-vous</li>
+            <li><i class="bi bi-check2-circle"></i> Stock temps réel et alertes automatiques</li>
             <li><i class="bi bi-check2-circle"></i> Accès sécurisé par rôles</li>
         </ul>
     </section>

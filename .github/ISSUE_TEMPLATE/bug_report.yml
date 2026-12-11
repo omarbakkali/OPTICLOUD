@@ -1,0 +1,67 @@
+name: Signaler un bug
+description: Décrire un comportement inattendu dans l'application
+title: "[Bug] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Merci de prendre le temps de décrire le problème.
+        **Ne publiez jamais d'identifiants, de données clients ou de sauvegarde de production.**
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description du problème
+      description: Ce qui se produit, et ce qui devrait se produire.
+      placeholder: "Ex. : la sortie de stock est acceptée alors que la quantité dépasse le stock disponible."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Étapes de reproduction
+      description: Liste numérotée des actions permettant de reproduire le bug.
+      placeholder: |
+        1. Se connecter en administrateur
+        2. Ouvrir Montures → une fiche
+        3. Cliquer sur Mouvement de stock
+        4. Saisir une sortie de 9 pour un stock de 5
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Comportement attendu
+      placeholder: "La sortie doit être refusée avec un message explicite."
+    validations:
+      required: true
+
+  - type: input
+    id: environment
+    attributes:
+      label: Environnement
+      description: Version de PHP, MySQL/MariaDB et type de serveur.
+      placeholder: "PHP 8.2 · MariaDB 10.6 · WAMP / cPanel"
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version de l'application
+      description: Visible en bas du menu latéral ou dans config/config.php.
+      placeholder: "4.2"
+    validations:
+      required: true
+
+  - type: textarea
+    id: logs
+    attributes:
+      label: Journaux ou capture d'écran
+      description: Extrait pertinent de storage/logs/php-error.log ou capture anonymisée.
+      render: shell
+    validations:
+      required: false

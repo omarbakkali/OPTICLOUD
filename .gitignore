@@ -1,0 +1,31 @@
+# Réglages locaux (ne jamais versionner les identifiants d'un serveur)
+config/config.local.php
+.env
+.env.*
+
+# Journaux, sauvegardes et exports générés
+storage/logs/*
+!storage/logs/.gitkeep
+storage/backups/
+*.log
+*.sql.gz
+*.zip
+
+# Système d'exploitation
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Éditeurs et IDE
+.idea/
+.vscode/*
+!.vscode/extensions.json
+*.sublime-project
+*.sublime-workspace
+*.swp
+
+# Dépendances et fichiers temporaires
+node_modules/
+vendor/
+.tmp/
+.tmp-shot/

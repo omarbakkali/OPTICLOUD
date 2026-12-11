@@ -1,0 +1,49 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  lint:
+    name: Syntaxe PHP ${{ matrix.php }}
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        php: ['7.4', '8.0', '8.1', '8.2', '8.3']
+
+    steps:
+      - name: Récupérer le dépôt
+        uses: actions/checkout@v4
+
+      - name: Installer PHP
+        uses: shivammathur/setup-php@v2
+        with:
+          php-version: ${{ matrix.php }}
+          coverage: none
+          tools: none
+
+      - name: Vérifier la syntaxe de tous les fichiers PHP
+        shell: bash
+        run: |
+          status=0
+          while IFS= read -r -d '' file; do
+            if ! php -l "$file" > /dev/null; then
+              php -l "$file"
+              status=1
+            fi
+          done < <(find . -name '*.php' -not -path './assets/*' -not -path './node_modules/*' -print0)
+          exit $status
+
+      - name: Vérifier la présence des fichiers essentiels
+        shell: bash
+        run: |
+          for f in index.php config/config.php includes/bootstrap.php includes/crud.php README.md LICENSE; do
+            test -f "$f" || { echo "Fichier manquant : $f"; exit 1; }
+          done
